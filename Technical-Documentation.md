@@ -2,11 +2,17 @@
 
 **Front End:**
 Bootstrap – For front end themes
+
 Font Awesome – For icons
+
 JQuery – For intervals and timeouts
+
 Google Fonts – For home page styling
+
 Angular Js – Front end framework
+
 Angular Routing – Front end routing
+
 UI bootstrap – For tabs in Admin pages
 
 **Back End:**
