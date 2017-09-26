@@ -2,9 +2,7 @@
 
 **Front End:**
 Bootstrap – For front end themes
-
 Font Awesome – For icons
-
 JQuery – For intervals and timeouts
 
 Google Fonts – For home page styling
